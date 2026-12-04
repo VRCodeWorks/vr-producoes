@@ -2,8 +2,7 @@
 
 ## Antes de publicar
 Abra `index.html` num editor de texto e troque:
-- `55SEUNUMERO` (aparece 2 vezes) pelo WhatsApp da empresa, só números, com 55 + DDD. Ex.: `5512999998888`
-- Os `href="#"` de INSTAGRAM e VIMEO pelos links dos perfis.
+- O WhatsApp (5512997380166) e o Instagram (@_vrfotos) já estão configurados.
 - Confira se o e-mail `vrproducoessjc@gmail.com` é o que deve aparecer no site.
 
 ## Publicar grátis no GitHub Pages

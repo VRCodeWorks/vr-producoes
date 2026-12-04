@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;400;600;800&family=JetBrains+Mono:wght@400;500&family=Bebas+Neue&family=Playfair+Display:ital,wght@1,500&family=Great+Vibes&family=Cormorant+Garamond:wght@300&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#070707;--fg:#F2EFE8;--mute:#A8A49B;--dim:#8C887F;--line:#222;--rec:#E5484D;--mono:'JetBrains Mono',ui-monospace,monospace}
 *{box-sizing:border-box}
@@ -63,8 +63,13 @@ h1 .ln{display:block;overflow:hidden}
 
 /* faixa */
 .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0;overflow:hidden}
-.track{display:flex;width:max-content;gap:56px;animation:marquee 22s linear infinite;font-size:clamp(44px,7vw,104px);font-weight:800;letter-spacing:-.04em;white-space:nowrap;align-items:center}
-.track i{width:18px;height:18px;border-radius:50%;background:var(--rec);flex:none}
+.track{display:flex;width:max-content;gap:48px;animation:marquee 30s linear infinite;font-size:clamp(30px,4.4vw,64px);white-space:nowrap;align-items:center;line-height:1.15}
+.track i{width:12px;height:12px;border-radius:50%;background:var(--rec);flex:none}
+.f1{font-family:'Bebas Neue',sans-serif;letter-spacing:.06em;font-size:1.1em}
+.f2{font-family:'Playfair Display',serif;font-style:italic;font-weight:500}
+.f3{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:-.04em;text-transform:uppercase}
+.f4{font-family:'Great Vibes',cursive;font-size:1.3em;line-height:1}
+.f5{font-family:'Cormorant Garamond',serif;font-weight:300;letter-spacing:.22em;text-transform:uppercase}
 @keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 
 /* obras */
@@ -139,10 +144,10 @@ footer{padding:28px 48px;border-top:1px solid var(--line);display:flex;flex-wrap
   </div>
 </section>
 
-<section class="marquee" aria-label="Serviços: fotografia, filmagem, edição e color">
+<section class="marquee" aria-label="Serviços: filmagem, edição, fotografia esportiva, casamentos e eventos">
   <div class="track" aria-hidden="true">
-    <span>FOTOGRAFIA</span><i></i><span class="out">FILMAGEM</span><i></i><span>EDIÇÃO</span><i></i><span class="out">COLOR</span><i></i>
-    <span>FOTOGRAFIA</span><i></i><span class="out">FILMAGEM</span><i></i><span>EDIÇÃO</span><i></i><span class="out">COLOR</span><i></i>
+    <span class="f1">Filmagem</span><i></i><span class="f2">Edição</span><i></i><span class="f3 out">Fotografia esportiva</span><i></i><span class="f4">Casamentos</span><i></i><span class="f5">Eventos</span><i></i>
+    <span class="f1">Filmagem</span><i></i><span class="f2">Edição</span><i></i><span class="f3 out">Fotografia esportiva</span><i></i><span class="f4">Casamentos</span><i></i><span class="f5">Eventos</span><i></i>
   </div>
 </section>
 
@@ -187,10 +192,9 @@ footer{padding:28px 48px;border-top:1px solid var(--line);display:flex;flex-wrap
   <img src="img/logo.png" alt="VR Produções" loading="lazy" class="rv">
   <span class="mono" style="color:var(--mute)">CENA FINAL</span>
   <h2 class="rv">Vamos <span class="out">filmar?</span></h2>
-  <!-- TROQUE o número abaixo pelo WhatsApp da VR Produções (só dígitos, com 55 e DDD) -->
-  <a class="mag" href="https://wa.me/55SEUNUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento">Pedir orçamento</a>
+  <a class="mag" href="https://wa.me/5512997380166?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento">Pedir orçamento</a>
   <div class="links mono">
-    <a href="#">INSTAGRAM</a><a href="#">VIMEO</a><a href="https://wa.me/55SEUNUMERO">WHATSAPP</a><a href="mailto:vrproducoessjc@gmail.com">VRPRODUCOESSJC@GMAIL.COM</a>
+    <a href="https://www.instagram.com/_vrfotos/" target="_blank" rel="noopener">INSTAGRAM</a><a href="https://wa.me/5512997380166" target="_blank" rel="noopener">WHATSAPP</a><a href="mailto:vrproducoessjc@gmail.com">VRPRODUCOESSJC@GMAIL.COM</a>
   </div>
 </section>
 
