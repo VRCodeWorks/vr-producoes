@@ -128,7 +128,14 @@ footer{padding:28px 48px;border-top:1px solid var(--line);display:flex;flex-wrap
 .rv{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  .grain{animation:none}
+  .hero .sl,.hero .sl.on{transform:none;transition:opacity 1.6s ease}
+  .ch{animation-name:fadeIn}
+  .track{animation-duration:45s}
+  .rv{transform:none;transition:opacity 1s}
+}
+@keyframes fadeIn{0%{opacity:0}100%{opacity:1}}
 </style>
 </head>
 <body>
