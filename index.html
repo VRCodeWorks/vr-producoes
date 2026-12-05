@@ -92,6 +92,8 @@ h2 b{font-weight:800}
 .info .k{font-size:15px;color:#D6D2C9}
 @media(max-width:800px){.acc{flex-direction:column;height:auto}.proj{flex:none;height:110px;transition:height .7s cubic-bezier(.2,.8,.2,1)}.proj.on{height:460px}.info .t{font-size:30px}}
 
+.cta-port{display:inline-flex;align-items:center;gap:14px;padding:18px 34px;border:1px solid var(--fg);border-radius:999px;font-size:16px;font-weight:600;transition:background .3s,color .3s}
+.cta-port:hover{background:var(--fg);color:var(--bg)}
 /* processo */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:48px;padding:64px 0}
 .steps div{display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--fg);padding-top:24px}
@@ -144,16 +146,17 @@ footer{padding:28px 48px;border-top:1px solid var(--line);display:flex;flex-wrap
 <div class="cursor" aria-hidden="true">PLAY</div>
 
 <section class="hero" id="topo">
-  <img class="sl on" src="img/hero.jpg" alt="" fetchpriority="high" style="object-position:55% 40%">
-  <img class="sl" src="img/hero2.jpg" alt="" style="object-position:60% 35%">
-  <img class="sl" src="img/hero3.jpg" alt="" loading="lazy" style="object-position:50% 35%">
+  <img class="sl on" src="img/hero4.jpg" alt="" fetchpriority="high" style="object-position:55% 35%">
+  <img class="sl" src="img/hero.jpg" alt="" style="object-position:55% 40%">
+  <img class="sl" src="img/hero5.jpg" alt="" loading="lazy" style="object-position:55% 40%">
+  <img class="sl" src="img/hero2.jpg" alt="" loading="lazy" style="object-position:60% 35%">
   <div class="lamp" aria-hidden="true"></div>
   <div class="bar t" aria-hidden="true"></div>
   <div class="bar b" aria-hidden="true"></div>
 
   <header class="wrap">
     <a href="#topo" aria-label="VR Produções, início"><img src="img/logo.png" alt="VR Produções"></a>
-    <nav aria-label="Principal"><a href="#obras">OBRAS</a><a href="#servicos">SERVIÇOS</a><a href="#contato">CONTATO</a></nav>
+    <nav aria-label="Principal"><a href="portfolio.html">PORTFÓLIO</a><a href="#obras">OBRAS</a><a href="#servicos">SERVIÇOS</a><a href="#contato">CONTATO</a></nav>
   </header>
 
   <div class="hero-mid wrap">
@@ -184,25 +187,33 @@ footer{padding:28px 48px;border-top:1px solid var(--line);display:flex;flex-wrap
   </div>
   <div class="acc rv">
     <button class="proj on" type="button" aria-expanded="true">
-      <img src="img/p5.jpg" alt="Padre elevando a hóstia diante do cálice dourado" loading="lazy" style="object-position:50% 30%">
+      <img src="img/port/casal-palmeiras.jpg" alt="Casal abraçado entre palmeiras" loading="lazy" style="object-position:50% 35%">
       <span class="mono">01</span>
-      <span class="info"><span class="mono" style="color:var(--dim)">DSC01952</span><span class="t">Primeira Eucaristia</span><span class="k">Evento religioso · Cobertura fotográfica</span></span>
+      <span class="info"><span class="mono" style="color:var(--dim)">CASAIS</span><span class="t">Pré-wedding</span><span class="k">Alisson e Tayssa · Ensaio</span></span>
     </button>
     <button class="proj" type="button" aria-expanded="false">
-      <img src="img/p1.jpg" alt="Jogador da Suécia chutando a bola" loading="lazy" style="object-position:50% 45%">
+      <img src="img/port/gama-barra.jpg" alt="Atleta na barra durante treino" loading="lazy" style="object-position:50% 30%">
       <span class="mono">02</span>
-      <span class="info"><span class="mono" style="color:var(--dim)">DSC03683</span><span class="t">Suécia x França</span><span class="k">Futebol amador · Fotografia esportiva</span></span>
+      <span class="info"><span class="mono" style="color:var(--dim)">EMPRESAS</span><span class="t">Arena Gamacross</span><span class="k">Fitness · Fotos para redes</span></span>
     </button>
     <button class="proj" type="button" aria-expanded="false">
-      <img src="img/p2.jpg" alt="Catequista acendendo o círio pascal no altar" loading="lazy" style="object-position:45% 40%">
+      <img src="img/port/n3x-modelo.jpg" alt="Modelo com camiseta N3X em muro grafitado" loading="lazy" style="object-position:50% 40%">
       <span class="mono">03</span>
-      <span class="info"><span class="mono" style="color:var(--dim)">DSC01836</span><span class="t">O círio</span><span class="k">Primeira Eucaristia · Detalhes da cerimônia</span></span>
+      <span class="info"><span class="mono" style="color:var(--dim)">MODA</span><span class="t">N3X</span><span class="k">Lookbook · Marca de roupas</span></span>
     </button>
     <button class="proj" type="button" aria-expanded="false">
-      <img src="img/p3.jpg" alt="Capitão cobrando lateral com a bola acima da cabeça" loading="lazy" style="object-position:50% 30%">
+      <img src="img/port/cirio.jpg" alt="Catequista acendendo o círio pascal no altar" loading="lazy" style="object-position:45% 40%">
       <span class="mono">04</span>
-      <span class="info"><span class="mono" style="color:var(--dim)">DSC03369</span><span class="t">Em campo</span><span class="k">Suécia x França · Retrato em ação</span></span>
+      <span class="info"><span class="mono" style="color:var(--dim)">EVENTOS</span><span class="t">Primeira Eucaristia</span><span class="k">Cobertura de cerimônia</span></span>
     </button>
+    <button class="proj" type="button" aria-expanded="false">
+      <img src="img/port/suecia-chute.jpg" alt="Jogador da Suécia chutando a bola" loading="lazy" style="object-position:50% 45%">
+      <span class="mono">05</span>
+      <span class="info"><span class="mono" style="color:var(--dim)">ESPORTES</span><span class="t">Suécia x França</span><span class="k">Futebol amador</span></span>
+    </button>
+  </div>
+  <div class="rv" style="display:flex;justify-content:center;margin-top:48px">
+    <a class="cta-port" href="portfolio.html">Ver portfólio completo <span aria-hidden="true">→</span></a>
   </div>
 </section>
 

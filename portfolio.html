@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio · VR Produções</title>
+<meta name="description" content="Portfólio da VR Produções: casamentos e casais, empresas e marcas, esportes e fitness, eventos e celebrações.">
+<meta property="og:title" content="Portfólio · VR Produções">
+<meta property="og:image" content="img/port/casal-beijo.jpg">
+<meta name="theme-color" content="#070707">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070707;--fg:#F2EFE8;--mute:#A8A49B;--dim:#8C887F;--line:#222;--rec:#E5484D;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Inter Tight',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--fg);text-decoration:none}a:hover{color:#fff}
+img{display:block;max-width:100%;height:auto}
+.mono{font-family:var(--mono);letter-spacing:.12em;font-size:13px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 48px}
+@media(max-width:700px){.wrap{padding:0 16px}}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:60;opacity:.07;animation:grain .6s steps(3) infinite}
+.grain svg{width:100%;height:100%}
+@keyframes grain{0%{transform:translate(0,0)}33%{transform:translate(-3%,2%)}66%{transform:translate(2%,-3%)}100%{transform:translate(0,0)}}
+header{position:sticky;top:0;z-index:40;background:rgba(7,7,7,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+.bar img{height:54px;width:auto}
+nav{display:flex;flex-wrap:wrap;gap:28px}
+nav a{font-family:var(--mono);font-size:13px;letter-spacing:.1em;padding:10px 0}
+nav a[aria-current]{color:var(--rec)}
+.intro{padding:96px 0 48px;display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;align-items:flex-end}
+h1{margin:0;font-size:clamp(64px,11vw,176px);line-height:.88;font-weight:800;letter-spacing:-.06em;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+h1 span{color:transparent;-webkit-text-stroke:1.5px var(--fg);font-weight:200}
+.intro p{margin:0;max-width:420px;font-size:17px;line-height:1.6;color:var(--mute);animation:up 1s .2s both}
+.rec{color:var(--mute);display:flex;gap:10px;align-items:center;margin-bottom:20px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--rec);animation:blink 1.2s infinite}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:.15}}
+@keyframes up{0%{opacity:0;transform:translateY(30px)}100%{opacity:1;transform:none}}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;padding:8px 0 40px;position:sticky;top:83px;z-index:30;background:linear-gradient(var(--bg) 70%,rgba(7,7,7,0))}
+.tab{font:inherit;font-size:15px;color:var(--fg);background:transparent;border:1px solid #3A3833;border-radius:999px;padding:12px 20px;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.tab sup{font-family:var(--mono);font-size:10px;color:var(--dim);margin-left:2px}
+.tab:hover{border-color:var(--fg)}
+.tab.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}.tab.on sup{color:#555}
+.grid{columns:3 340px;column-gap:16px}
+.it{margin:0 0 16px;break-inside:avoid;opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.it.in{opacity:1;transform:none}
+.it.hide{display:none}
+.open{display:block;position:relative;width:100%;padding:0;border:0;background:#1A1917;border-radius:6px;overflow:hidden;cursor:zoom-in;color:inherit;font:inherit;text-align:left}
+.open img{width:100%;transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .6s}
+.open:hover img,.open:focus-visible img{transform:scale(1.05)}
+figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 20px 18px;background:linear-gradient(to top,rgba(7,7,7,.9),rgba(7,7,7,0));display:flex;flex-direction:column;gap:4px;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}
+.open:hover figcaption,.open:focus-visible figcaption{opacity:1;transform:none}
+@media(hover:none){figcaption{opacity:1;transform:none}}
+figcaption b{font-size:20px;font-weight:700;letter-spacing:-.02em}
+figcaption span{font-size:14px;color:#D6D2C9}
+.vid{position:absolute;top:14px;left:14px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;background:var(--rec);color:var(--bg);padding:6px 10px;border-radius:999px}
+.fim{padding:120px 20px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:32px;border-top:1px solid var(--line);margin-top:80px}
+.fim h2{margin:0;font-size:clamp(44px,8vw,120px);line-height:.92;font-weight:800;letter-spacing:-.05em}
+.fim h2 span{color:transparent;-webkit-text-stroke:1.5px var(--fg);font-weight:200}
+.btn{display:inline-flex;padding:20px 36px;border-radius:999px;background:var(--fg);color:var(--bg);font-weight:600;font-size:17px;transition:background .3s,transform .3s}
+.btn:hover{background:var(--rec);color:var(--bg);transform:scale(1.05)}
+footer{padding:28px 48px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;color:var(--dim);font-family:var(--mono);font-size:12px;letter-spacing:.1em}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(5,5,5,.96);display:none;align-items:center;justify-content:center;padding:64px 80px}
+.lb.on{display:flex;animation:fade .3s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.lb img{max-width:100%;max-height:calc(100vh - 160px);width:auto;height:auto;border-radius:4px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb .cap{position:absolute;bottom:24px;left:0;right:0;text-align:center;font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--mute)}
+.lb button{position:absolute;background:transparent;border:1px solid #444;color:var(--fg);width:56px;height:56px;border-radius:50%;cursor:pointer;font-size:22px;display:flex;align-items:center;justify-content:center;transition:background .3s,border-color .3s}
+.lb button:hover{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.lb .x{top:20px;right:20px}.lb .pv{left:16px;top:50%;margin-top:-28px}.lb .nx{right:16px;top:50%;margin-top:-28px}
+@media(max-width:700px){.lb{padding:72px 12px 64px}.lb .pv,.lb .nx{top:auto;bottom:12px;margin:0}.lb .cap{bottom:80px}}
+@media(prefers-reduced-motion:reduce){.grain{animation:none}.it{transform:none;transition:opacity .9s}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"><svg><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg></div>
+
+<header><div class="wrap bar">
+  <a href="index.html" aria-label="VR Produções, início"><img src="img/logo.png" alt="VR Produções"></a>
+  <nav aria-label="Principal"><a href="index.html">INÍCIO</a><a href="portfolio.html" aria-current="page">PORTFÓLIO</a><a href="index.html#servicos">SERVIÇOS</a><a href="#contato">CONTATO</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <div class="rec mono"><span class="dot"></span>ARQUIVO · 23 TRABALHOS</div>
+      <h1>Portfó<span>lio</span></h1>
+    </div>
+    <p>Uma seleção dos nossos trabalhos em foto e vídeo: casamentos, ensaios, empresas, esportes e celebrações. Clique em qualquer imagem para ver em tela cheia.</p>
+  </section>
+
+  <div class="tabs" role="group" aria-label="Filtrar por tipo de trabalho"><button type="button" class="tab on" data-f="todos" aria-pressed="true">Todos <sup>23</sup></button><button type="button" class="tab" data-f="casais" aria-pressed="false">Casamentos e casais <sup>7</sup></button><button type="button" class="tab" data-f="empresas" aria-pressed="false">Empresas e marcas <sup>4</sup></button><button type="button" class="tab" data-f="esportes" aria-pressed="false">Esportes e fitness <sup>7</sup></button><button type="button" class="tab" data-f="eventos" aria-pressed="false">Eventos e celebrações <sup>5</sup></button></div>
+
+  <div class="grid">
+    <figure class="it" data-c="casais"><button type="button" class="open" data-i="0" aria-label="Ampliar: Pré-wedding, Alisson e Tayssa"><img src="img/port/casal-beijo.jpg" alt="Pré-wedding — Alisson e Tayssa" width="1500" height="1000" loading="lazy"><figcaption><b>Pré-wedding</b><span>Alisson e Tayssa</span></figcaption></button></figure>
+    <figure class="it" data-c="casais"><button type="button" class="open" data-i="1" aria-label="Ampliar: Pré-wedding, Alisson e Tayssa"><img src="img/port/casal-palmeiras.jpg" alt="Pré-wedding — Alisson e Tayssa" width="1000" height="1500" loading="lazy"><figcaption><b>Pré-wedding</b><span>Alisson e Tayssa</span></figcaption></button></figure>
+    <figure class="it" data-c="casais"><button type="button" class="open" data-i="2" aria-label="Ampliar: Pré-wedding, Alisson e Tayssa"><img src="img/port/casal-flor.jpg" alt="Pré-wedding — Alisson e Tayssa" width="1500" height="1000" loading="lazy"><figcaption><b>Pré-wedding</b><span>Alisson e Tayssa</span></figcaption></button></figure>
+    <figure class="it" data-c="casais"><button type="button" class="open" data-i="3" aria-label="Ampliar: Pré-wedding, Alisson e Tayssa"><img src="img/port/casal-arvore.jpg" alt="Pré-wedding — Alisson e Tayssa" width="1000" height="1500" loading="lazy"><figcaption><b>Pré-wedding</b><span>Alisson e Tayssa</span></figcaption></button></figure>
+    <figure class="it" data-c="casais"><button type="button" class="open" data-i="4" aria-label="Ampliar: Casamento, Paulo e Ana"><img src="img/port/casamento-beijo.jpg" alt="Casamento — Paulo e Ana" width="1000" height="1500" loading="lazy"><figcaption><b>Casamento</b><span>Paulo e Ana</span></figcaption></button></figure>
+    <figure class="it" data-c="casais"><button type="button" class="open" data-i="5" aria-label="Ampliar: Casamento, Paulo e Ana"><img src="img/port/casamento-saida.jpg" alt="Casamento — Paulo e Ana" width="1000" height="1500" loading="lazy"><figcaption><b>Casamento</b><span>Paulo e Ana</span></figcaption></button></figure>
+    <figure class="it" data-c="casais"><button type="button" class="open" data-i="6" aria-label="Ampliar: Chá revelação, Bianca · vídeo"><img src="img/port/revelacao.jpg" alt="Chá revelação — Bianca · vídeo" width="844" height="1500" loading="lazy"><span class="vid">VÍDEO</span><figcaption><b>Chá revelação</b><span>Bianca · vídeo</span></figcaption></button></figure>
+    <figure class="it" data-c="empresas"><button type="button" class="open" data-i="7" aria-label="Ampliar: Lookbook, N3X · moda"><img src="img/port/n3x-modelo.jpg" alt="Lookbook — N3X · moda" width="1000" height="1500" loading="lazy"><figcaption><b>Lookbook</b><span>N3X · moda</span></figcaption></button></figure>
+    <figure class="it" data-c="empresas"><button type="button" class="open" data-i="8" aria-label="Ampliar: Produto, N3X · moda"><img src="img/port/n3x-produto.jpg" alt="Produto — N3X · moda" width="1500" height="1000" loading="lazy"><figcaption><b>Produto</b><span>N3X · moda</span></figcaption></button></figure>
+    <figure class="it" data-c="empresas"><button type="button" class="open" data-i="9" aria-label="Ampliar: Fachada, LivaPoke · vídeo"><img src="img/port/livapoke.jpg" alt="Fachada — LivaPoke · vídeo" width="844" height="1500" loading="lazy"><span class="vid">VÍDEO</span><figcaption><b>Fachada</b><span>LivaPoke · vídeo</span></figcaption></button></figure>
+    <figure class="it" data-c="empresas"><button type="button" class="open" data-i="10" aria-label="Ampliar: Arena Gamacross, Retrato de equipe"><img src="img/port/gama-coach.jpg" alt="Arena Gamacross — Retrato de equipe" width="1000" height="1500" loading="lazy"><figcaption><b>Arena Gamacross</b><span>Retrato de equipe</span></figcaption></button></figure>
+    <figure class="it" data-c="esportes"><button type="button" class="open" data-i="11" aria-label="Ampliar: Arena Gamacross, Treino funcional"><img src="img/port/gama-barra.jpg" alt="Arena Gamacross — Treino funcional" width="1000" height="1500" loading="lazy"><figcaption><b>Arena Gamacross</b><span>Treino funcional</span></figcaption></button></figure>
+    <figure class="it" data-c="esportes"><button type="button" class="open" data-i="12" aria-label="Ampliar: Arena Gamacross, Retrato de atleta"><img src="img/port/gama-atleta.jpg" alt="Arena Gamacross — Retrato de atleta" width="1000" height="1500" loading="lazy"><figcaption><b>Arena Gamacross</b><span>Retrato de atleta</span></figcaption></button></figure>
+    <figure class="it" data-c="esportes"><button type="button" class="open" data-i="13" aria-label="Ampliar: Suécia x França, Futebol amador"><img src="img/port/suecia-chute.jpg" alt="Suécia x França — Futebol amador" width="844" height="1500" loading="lazy"><figcaption><b>Suécia x França</b><span>Futebol amador</span></figcaption></button></figure>
+    <figure class="it" data-c="esportes"><button type="button" class="open" data-i="14" aria-label="Ampliar: Suécia x França, Em campo"><img src="img/port/suecia-lateral.jpg" alt="Suécia x França — Em campo" width="844" height="1500" loading="lazy"><figcaption><b>Suécia x França</b><span>Em campo</span></figcaption></button></figure>
+    <figure class="it" data-c="esportes"><button type="button" class="open" data-i="15" aria-label="Ampliar: Suécia x França, Camisa 10"><img src="img/port/suecia-10.jpg" alt="Suécia x França — Camisa 10" width="844" height="1500" loading="lazy"><figcaption><b>Suécia x França</b><span>Camisa 10</span></figcaption></button></figure>
+    <figure class="it" data-c="esportes"><button type="button" class="open" data-i="16" aria-label="Ampliar: Suécia x França, Foto oficial"><img src="img/port/suecia-time.jpg" alt="Suécia x França — Foto oficial" width="1500" height="1000" loading="lazy"><figcaption><b>Suécia x França</b><span>Foto oficial</span></figcaption></button></figure>
+    <figure class="it" data-c="esportes"><button type="button" class="open" data-i="17" aria-label="Ampliar: Suécia x França, Condução de bola"><img src="img/port/suecia-conducao.jpg" alt="Suécia x França — Condução de bola" width="1500" height="1000" loading="lazy"><figcaption><b>Suécia x França</b><span>Condução de bola</span></figcaption></button></figure>
+    <figure class="it" data-c="eventos"><button type="button" class="open" data-i="18" aria-label="Ampliar: Primeira Eucaristia, O círio"><img src="img/port/cirio.jpg" alt="Primeira Eucaristia — O círio" width="1000" height="1500" loading="lazy"><figcaption><b>Primeira Eucaristia</b><span>O círio</span></figcaption></button></figure>
+    <figure class="it" data-c="eventos"><button type="button" class="open" data-i="19" aria-label="Ampliar: Primeira Eucaristia, Consagração"><img src="img/port/padre.jpg" alt="Primeira Eucaristia — Consagração" width="1000" height="1500" loading="lazy"><figcaption><b>Primeira Eucaristia</b><span>Consagração</span></figcaption></button></figure>
+    <figure class="it" data-c="eventos"><button type="button" class="open" data-i="20" aria-label="Ampliar: Primeira Eucaristia, Leitura"><img src="img/port/leitura.jpg" alt="Primeira Eucaristia — Leitura" width="1500" height="1000" loading="lazy"><figcaption><b>Primeira Eucaristia</b><span>Leitura</span></figcaption></button></figure>
+    <figure class="it" data-c="eventos"><button type="button" class="open" data-i="21" aria-label="Ampliar: Primeira Eucaristia, Interior da igreja"><img src="img/port/igreja.jpg" alt="Primeira Eucaristia — Interior da igreja" width="1500" height="1000" loading="lazy"><figcaption><b>Primeira Eucaristia</b><span>Interior da igreja</span></figcaption></button></figure>
+    <figure class="it" data-c="eventos"><button type="button" class="open" data-i="22" aria-label="Ampliar: Bodas de 25 anos, Clari e família"><img src="img/port/bodas.jpg" alt="Bodas de 25 anos — Clari e família" width="1500" height="1000" loading="lazy"><figcaption><b>Bodas de 25 anos</b><span>Clari e família</span></figcaption></button></figure>
+  </div>
+</main>
+
+<section class="fim" id="contato">
+  <span class="mono" style="color:var(--mute)">PRÓXIMA CENA</span>
+  <h2>Seu projeto <span>pode ser o próximo.</span></h2>
+  <a class="btn" href="https://wa.me/5512997380166?text=Ol%C3%A1%2C%20vi%20o%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+  <a class="mono" href="https://www.instagram.com/_vrfotos/" target="_blank" rel="noopener" style="color:var(--mute)">MAIS NO INSTAGRAM @_VRFOTOS</a>
+</section>
+
+<footer><span>© <span class="yr">2026</span> VR PRODUÇÕES</span><a href="index.html">VOLTAR AO INÍCIO ↑</a></footer>
+
+<div class="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <img alt="">
+  <div class="cap"></div>
+  <button class="x" type="button" aria-label="Fechar">✕</button>
+  <button class="pv" type="button" aria-label="Anterior">←</button>
+  <button class="nx" type="button" aria-label="Próxima">→</button>
+</div>
+
+<script>
+(function(){
+  document.querySelector('.yr').textContent=new Date().getFullYear();
+  var its=[].slice.call(document.querySelectorAll('.it'));
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+  its.forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    var f=t.dataset.f;
+    tabs.forEach(function(x){x.classList.toggle('on',x===t);x.setAttribute('aria-pressed',x===t)});
+    its.forEach(function(el){var show=f==='todos'||el.dataset.c===f;el.classList.toggle('hide',!show);if(show){el.classList.remove('in');void el.offsetWidth;setTimeout(function(){el.classList.add('in')},30)}});
+  })});
+  var lb=document.querySelector('.lb'),lbi=lb.querySelector('img'),cap=lb.querySelector('.cap'),cur=0,last=null;
+  function vis(){return its.filter(function(el){return !el.classList.contains('hide')})}
+  function show(el){var im=el.querySelector('img');lbi.src=im.src;lbi.alt=im.alt;cap.textContent=el.querySelector('b').textContent.toUpperCase()+' · '+el.querySelector('figcaption span').textContent.toUpperCase();cur=vis().indexOf(el)}
+  function step(d){var v=vis();show(v[(cur+d+v.length)%v.length])}
+  function close(){lb.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
+  its.forEach(function(el){el.querySelector('.open').addEventListener('click',function(e){last=e.currentTarget;show(el);lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus()})});
+  lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=function(){step(-1)};lb.querySelector('.nx').onclick=function(){step(1)};
+  lb.addEventListener('click',function(e){if(e.target===lb)close()});
+  lb.addEventListener('keydown',function(e){if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+  var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)step(dx<0?1:-1);x0=null});
+})();
+</script>
+</body>
+</html>
